@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo y menciona a sus autores."
+title: "Control por señales EMG del juego Chrome Dino"
+type: software
+authors:
+  - family-names: Nieto Cruz
+    given-names: Hosman Javier
+  - family-names: Reyes Barrios
+    given-names: Joel Eduardo
+  - family-names: Polo Molano
+    given-names: Estefanía
+repository-code: "https://github.com/oHs-coder/EMG-Chrome-Dino"
+license: MIT
