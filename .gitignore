@@ -1,0 +1,11 @@
+# Credenciales
+secrets.h
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editores
+.vscode/
