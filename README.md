@@ -94,7 +94,7 @@ Mapear más grupos musculares a más acciones. Aplicación concreta en accesibil
 
 ## Autores
 
-Hosman Javier Nieto Cruz · Joel Eduardo Reyes Barrios · Estefanía Polo Molano. Universidad Distrital Francisco José de Caldas, Bogotá.
+[Hosman Javier Nieto Cruz](https://github.com/oHs-coder) · [Joel Eduardo Reyes Barrios](https://github.com/joel05reyes) · [Estefanía Polo Molano](https://github.com/Esteffannia). Universidad Distrital Francisco José de Caldas, Bogotá.
 
 ## Licencia y atribución
 
